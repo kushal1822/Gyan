@@ -1,0 +1,1 @@
+So the main bottleneck was the database because every consumer was writing one row at a time, so I batched the writes.

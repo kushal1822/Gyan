@@ -1,0 +1,1 @@
+We deployed it on Kubernetes with Helm, and used Redis and Postgres with pgbouncer.

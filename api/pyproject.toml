@@ -1,0 +1,54 @@
+[project]
+name = "api"
+version = "0.1.0"
+description = "Gyan AI voice mock interviewer backend API"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "fastapi>=0.168.3",
+    "httpx>=0.29.0",
+    "pydantic-ai-slim[openai]>=2.82.0",
+    "pydantic-settings>=2.16.4",
+    "pypdf>=7.4.1",
+    "python-docx>=1.2.0",
+    "python-multipart>=0.0.36",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "uvicorn[standard]>=0.58.0",
+    "websockets>=17.4",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "app"
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "respx>=0.23.1",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+extend-exclude = ["scripts/spike"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# PYDANTIC_AI_NO_BANNER is set before the imports.
+"app/main.py" = ["E402"]

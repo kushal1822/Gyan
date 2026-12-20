@@ -1,0 +1,287 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-gyan-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-gyan-sans);
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-ink: var(--ink);
+  --color-muted-ink: var(--muted-ink);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-ink: var(--brand-accent-ink);
+  --color-field: var(--field-1);
+  --color-field-ink: var(--field-1-ink);
+  --color-field-surface: var(--field-1-surface);
+  --color-field-muted: var(--field-1-muted);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.25);
+  --radius-2xl: calc(var(--radius) * 1.5);
+}
+
+/*
+ * Gyan Brand System — Direction: "The product performs"
+ * Palette: Graphite & Safety Orange (alternating cool light-grey fields)
+ * Typeface: Switzer (400, 500, 600)
+ */
+:root {
+  color-scheme: light;
+
+  --font-gyan-sans: "Switzer", var(--font-fallback-sans), -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Fluid type scale (5 steps — Switzer) */
+  --step-small: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
+  --step-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-lead: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --step-head: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+  --step-display: clamp(2.35rem, 1.2rem + 4.4vw, 4.75rem);
+
+  /* Layout rhythm */
+  --page-margin: clamp(1.25rem, 2.2vw, 2rem);
+  --page-gutter: clamp(0.75rem, 1.4vw, 1.5rem);
+
+  /* Motion tokens */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --t-press: 140ms;
+  --t-hover: 180ms;
+  --t-ui: 240ms;
+  --t-reveal: 700ms;
+
+  /* Light theme — Cool off-white ground + Graphite ink + Safety Orange accent */
+  --bg: #eff0f1;
+  --surface: #e3e5e8;
+  --surface-raised: #f8f9fa;
+  --ink: #18191b;
+  --muted-ink: #52565e;
+  --brand-accent: #ff4a1f;
+  --brand-accent-hover: #e63e15;
+  --brand-accent-ink: #18191b;
+
+  /* Alternating field in Light mode is Dark Graphite */
+  --field-1: #18191b;
+  --field-1-surface: #222427;
+  --field-1-ink: #eff0f1;
+  --field-1-muted: #9c9ea3;
+
+  /* Semantic status colours (WCAG AA on both surfaces) */
+  --status-demo-bg: #d9f2e3;
+  --status-demo-fg: #0f5c33;
+  --status-partial-bg: #faebd2;
+  --status-partial-fg: #824705;
+  --status-miss-bg: #f9dcdc;
+  --status-miss-fg: #991b1b;
+  --status-na-bg: #dfe2e6;
+  --status-na-fg: #464a52;
+
+  /* shadcn semantic mapping */
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface-raised);
+  --card-foreground: var(--ink);
+  --popover: var(--surface-raised);
+  --popover-foreground: var(--ink);
+  --primary: var(--brand-accent);
+  --primary-foreground: var(--brand-accent-ink);
+  --secondary: var(--surface);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface);
+  --muted-foreground: var(--muted-ink);
+  --accent: var(--surface);
+  --accent-foreground: var(--ink);
+  --destructive: #c42b1c;
+  --border: #d0d3d8;
+  --input: #d0d3d8;
+  --ring: var(--brand-accent);
+  --radius: 0.5rem;
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Dark theme (Studio default) — Graphite & Safety Orange */
+  --bg: #18191b;
+  --surface: #222427;
+  --surface-raised: #2a2d31;
+  --ink: #eff0f1;
+  --muted-ink: #9c9ea3;
+  --brand-accent: #ff4a1f;
+  --brand-accent-hover: #ff623d;
+  --brand-accent-ink: #18191b;
+
+  /* Alternating field in Dark mode is Cool Light Grey */
+  --field-1: #eff0f1;
+  --field-1-surface: #e2e4e8;
+  --field-1-ink: #18191b;
+  --field-1-muted: #52565e;
+
+  /* Semantic status colours (WCAG AA on dark graphite) */
+  --status-demo-bg: #132e20;
+  --status-demo-fg: #5ae09a;
+  --status-partial-bg: #30240f;
+  --status-partial-fg: #f7be59;
+  --status-miss-bg: #331919;
+  --status-miss-fg: #f98c8c;
+  --status-na-bg: #2a2c30;
+  --status-na-fg: #b2b5bc;
+
+  /* shadcn semantic mapping */
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface-raised);
+  --popover-foreground: var(--ink);
+  --primary: var(--brand-accent);
+  --primary-foreground: var(--brand-accent-ink);
+  --secondary: var(--surface-raised);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface);
+  --muted-foreground: var(--muted-ink);
+  --accent: var(--surface-raised);
+  --accent-foreground: var(--ink);
+  --destructive: #ef5350;
+  --border: #303338;
+  --input: #34373d;
+  --ring: var(--brand-accent);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    font-family: var(--font-gyan-sans);
+    background-color: var(--bg);
+    color: var(--ink);
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-size: var(--step-body);
+    line-height: 1.5;
+    letter-spacing: -0.005em;
+    min-height: 100dvh;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--brand-accent);
+    color: var(--brand-accent-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-accent);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    hyphens: none;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom range slider for the landing "Drag through the stages" blueprint */
+.gyan-stage-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 36px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.gyan-stage-range::-webkit-slider-runnable-track {
+  height: 8px;
+  background: transparent;
+}
+
+.gyan-stage-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  margin-top: -12px;
+  border-radius: 2px;
+  background: var(--brand-accent);
+  border: 2px solid var(--brand-accent-ink);
+  transition: transform var(--t-press) var(--ease-out);
+}
+
+.gyan-stage-range::-webkit-slider-thumb:hover {
+  transform: scale(1.06);
+}
+
+.gyan-stage-range::-moz-range-track {
+  height: 8px;
+  background: transparent;
+}
+
+.gyan-stage-range::-moz-range-thumb {
+  width: 32px;
+  height: 32px;
+  border-radius: 2px;
+  background: var(--brand-accent);
+  border: 2px solid var(--brand-accent-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

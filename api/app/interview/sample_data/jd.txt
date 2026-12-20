@@ -1,0 +1,16 @@
+VerveLedger Technologies — Senior Backend Engineer (Platform & Payments)
+Location: Bengaluru (Hybrid)
+
+ABOUT THE ROLE
+VerveLedger processes real-time B2B invoice settlements for mid-market treasuries. We are looking for a Senior Backend Engineer to own reliable event-driven pipelines, resilient container operations, and low-latency data paths.
+
+RESPONSIBILITIES & MUST-HAVE REQUIREMENTS
+- Design and operate event-driven systems with Apache Kafka at production scale, including consumer backpressure, retry semantics, and poison-message isolation.
+- Operate Kubernetes in production with Horizontal Pod Autoscaling, readiness probes, and zero-downtime rolling deployments.
+- Architect distributed caching with Redis, including TTL design, cache invalidation strategies, and stale-read or stampede protection.
+- Drive PostgreSQL performance tuning, schema indexing, and connection pooling under high write concurrency.
+- Own 24/7 production on-call rotations, SLO alerting thresholds, and blameless incident postmortems with measurable follow-up actions.
+
+NICE TO HAVE
+- Mentor junior engineers through code reviews and lead architecture design reviews across platform teams.
+- Experience with OpenTelemetry tracing, Prometheus alerting, or Go microservices.

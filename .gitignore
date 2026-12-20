@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Next.js / frontend builds
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Test, lint, typecheck & coverage artifacts
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+coverage/
+.coverage
+htmlcov/
+
+# Environment files (never commit real secrets)
+.env*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Agent handover + platform config (local only; never pushed)
+.handover/
+.claude/
+.agents/
+.agent/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+
+# Test / spike artifacts
+test-results/
+playwright-report/
+blob-report/
+api/scripts/spike/results/
+*.zip
+.cursor/
+.cursorignore

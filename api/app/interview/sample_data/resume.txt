@@ -1,0 +1,26 @@
+Rohan Deshmukh
+Backend & Platform Engineer | Bengaluru, India
+
+SUMMARY
+Backend engineer with 3+ years of experience building high-throughput payment and telemetry services in Python, Go, Kafka, Redis, and PostgreSQL. Focused on reliable event processing and query performance in production.
+
+EXPERIENCE
+
+Backend Engineer, Payments Platform — KaveriPay (Feb 2024 – Present)
+- Owned the payments settlement event pipeline on Apache Kafka (32-partition topics, consumer group batching, and a dead-letter retry queue with exponential backoff), cutting end-to-end settlement lag from 4 minutes 40 seconds to 22 seconds at 1,800 events per second.
+- Introduced a Redis Cluster read-through cache for merchant routing rules, lowering p99 lookup latency from 68 ms to 9 ms with a 94% cache hit ratio.
+- Tuned PostgreSQL ledger queries with composite partial indexes and PgBouncer transaction pooling, reducing checkout database CPU from 78% to 34% during peak sale traffic.
+- Deployed backend services to Kubernetes with Helm charts and Prometheus dashboards for staging and routine production releases.
+
+Software Engineer, Telemetry Ingestion — NilaGrid Systems (Nov 2022 – Jan 2024)
+- Built Python FastAPI ingestion services processing 400 telemetry requests per second from smart grid gateways with structured JSON logging and OpenTelemetry traces.
+- Partitioned PostgreSQL time-series meter tables by month and added archival jobs, reducing dashboard report query time from 2.4 seconds to 180 ms.
+- Participated in weekday business-hours support triage and maintained runbooks for ingestion queue backlogs.
+
+SKILLS
+Languages: Python, Go, SQL
+Data & Messaging: Apache Kafka, PostgreSQL, PgBouncer, Redis Cluster
+Infrastructure: Kubernetes, Helm, Docker, Prometheus, OpenTelemetry, GitHub Actions, Linux
+
+EDUCATION
+B.Tech in Computer Science and Engineering — Sahyadri Institute of Technology (2022)

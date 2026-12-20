@@ -1,0 +1,1 @@
+In my last role at Finlytics I owned the payments event pipeline on Kafka. I rebuilt the consumer service and added a retry queue with exponential backoff, which cut the end to end lag from about five minutes to under thirty seconds.

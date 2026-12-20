@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 2262 >>
+stream
+BT
+/F1 10 Tf
+48 756 Td
+14 TL
+(Rohan Deshmukh) Tj
+T* (Backend & Platform Engineer | Bengaluru, India) Tj
+T* () Tj
+T* (SUMMARY) Tj
+T* (Backend engineer with 3+ years of experience building high-throughput payment and) Tj
+T* (telemetry services in Python, Go, Kafka, Redis, and PostgreSQL. Focused on reliable) Tj
+T* (event processing and query performance in production.) Tj
+T* () Tj
+T* (EXPERIENCE) Tj
+T* () Tj
+T* (Backend Engineer, Payments Platform - KaveriPay \(Feb 2024 - Present\)) Tj
+T* (- Owned the payments settlement event pipeline on Apache Kafka \(32-partition topics,) Tj
+T* (  consumer group batching, and a dead-letter retry queue with exponential backoff\),) Tj
+T* (  cutting end-to-end settlement lag from 4 minutes 40 seconds to 22 seconds at 1,800) Tj
+T* (  events per second.) Tj
+T* (- Introduced a Redis Cluster read-through cache for merchant routing rules, lowering) Tj
+T* (  p99 lookup latency from 68 ms to 9 ms with a 94% cache hit ratio.) Tj
+T* (- Tuned PostgreSQL ledger queries with composite partial indexes and PgBouncer) Tj
+T* (  transaction pooling, reducing checkout database CPU from 78% to 34% during peak sale) Tj
+T* (  traffic.) Tj
+T* (- Deployed backend services to Kubernetes with Helm charts and Prometheus dashboards) Tj
+T* (  for staging and routine production releases.) Tj
+T* () Tj
+T* (Software Engineer, Telemetry Ingestion - NilaGrid Systems \(Nov 2022 - Jan 2024\)) Tj
+T* (- Built Python FastAPI ingestion services processing 400 telemetry requests per second) Tj
+T* (  from smart grid gateways with structured JSON logging and OpenTelemetry traces.) Tj
+T* (- Partitioned PostgreSQL time-series meter tables by month and added archival jobs,) Tj
+T* (  reducing dashboard report query time from 2.4 seconds to 180 ms.) Tj
+T* (- Participated in weekday business-hours support triage and maintained runbooks for) Tj
+T* (  ingestion queue backlogs.) Tj
+T* () Tj
+T* (SKILLS) Tj
+T* (Languages: Python, Go, SQL) Tj
+T* (Data & Messaging: Apache Kafka, PostgreSQL, PgBouncer, Redis Cluster) Tj
+T* (Infrastructure: Kubernetes, Helm, Docker, Prometheus, OpenTelemetry, GitHub Actions,) Tj
+T* (Linux) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (B.Tech in Computer Science and Engineering - Sahyadri Institute of Technology \(2022\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000002499 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2625
+%%EOF
