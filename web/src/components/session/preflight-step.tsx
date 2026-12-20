@@ -299,7 +299,9 @@ export function PreflightStep({
           Plays a short voice-band tone to check whether your microphone hears
           your speakers. On a headset, hands-free barge-in stays active. On
           laptop speakers, Gyan gates your mic during AI speech so you interrupt
-          cleanly with Space.
+          cleanly with{" "}
+          <span className="pointer-coarse:hidden">Space</span>
+          <span className="hidden pointer-coarse:inline">the Interrupt button</span>.
         </p>
 
         {echoError && (
@@ -340,9 +342,19 @@ export function PreflightStep({
               </p>
               <p className="mt-0.5 text-[13px] opacity-90 tabular-nums">
                 Measured speaker bleed: {echoResult.echoDb.toFixed(1)} dB.{" "}
-                {echoResult.mode === "headset"
-                  ? "Hands-free interruption and Spacebar both work."
-                  : "Mic will pause while Gyan speaks; press Space or Interrupt to jump in. Plugging in headphones gives the smoothest experience."}
+                {echoResult.mode === "headset" ? (
+                  <>
+                    Hands-free interruption
+                    <span className="pointer-coarse:hidden"> and Spacebar both work.</span>
+                    <span className="hidden pointer-coarse:inline"> works.</span>
+                  </>
+                ) : (
+                  <>
+                    Mic will pause while Gyan speaks; press{" "}
+                    <span className="pointer-coarse:hidden">Space or </span>
+                    Interrupt to jump in. Plugging in headphones gives the smoothest experience.
+                  </>
+                )}
               </p>
             </div>
           </div>
@@ -372,7 +384,8 @@ export function PreflightStep({
                 Headset mode
               </p>
               <p className="mt-0.5 text-[13px] text-[var(--muted-ink)]">
-                Hands-free barge-in + Spacebar controls.
+                Hands-free barge-in
+                <span className="pointer-coarse:hidden"> + Spacebar controls</span>.
               </p>
             </button>
 
@@ -390,7 +403,9 @@ export function PreflightStep({
                 Speakers mode
               </p>
               <p className="mt-0.5 text-[13px] text-[var(--muted-ink)]">
-                Mic gated during AI speech; interrupt via Space.
+                Mic gated during AI speech; interrupt via{" "}
+                <span className="pointer-coarse:hidden">Space</span>
+                <span className="hidden pointer-coarse:inline">the Interrupt button</span>.
               </p>
             </button>
           </div>

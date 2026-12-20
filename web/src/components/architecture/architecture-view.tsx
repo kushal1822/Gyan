@@ -6,6 +6,7 @@ import { Activity, ExternalLink, FileCode2 } from "lucide-react";
 import { ApiError, getLatencyStats, type LatencyStats } from "@/lib/api";
 import { FIXTURE_LATENCY_STATS } from "@/lib/interview-mock/fixtures";
 import { Skeleton } from "@/components/ui/skeleton";
+import { useTheme } from "@/components/theme-provider";
 
 const TOC_ITEMS = [
   { id: "overview", label: "Overview" },
@@ -62,6 +63,10 @@ function InteractiveDiagram({
   svgSrc: string;
   heightClass?: string;
 }) {
+  // Archify reads ?theme= before first paint, so the diagram follows the app
+  // theme instead of the OS preference (the sandboxed iframe has no storage).
+  const { theme } = useTheme();
+  const themedSrc = `${htmlSrc}?theme=${theme}`;
   return (
     <figure
       data-diagram-slot={id}
@@ -82,7 +87,7 @@ function InteractiveDiagram({
             <span>Static SVG</span>
           </a>
           <a
-            href={htmlSrc}
+            href={themedSrc}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 font-medium text-[var(--ink)] hover:text-[var(--brand-accent)] transition-colors"
@@ -93,15 +98,15 @@ function InteractiveDiagram({
         </div>
       </div>
 
-      <div className="w-full bg-[#f5f5f5]">
+      <div className="w-full bg-[var(--bg)]">
         <iframe
-          src={htmlSrc}
+          src={themedSrc}
           title={title}
           sandbox="allow-scripts"
-          className={`w-full ${heightClass} border-0 block bg-[#f5f5f5]`}
+          className={`w-full ${heightClass} border-0 block bg-[var(--bg)]`}
         />
         <noscript>
-          <div className="p-4 bg-[#f5f5f5] overflow-x-auto">
+          <div className="p-4 bg-[var(--bg)] overflow-x-auto">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={svgSrc}

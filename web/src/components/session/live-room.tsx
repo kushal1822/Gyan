@@ -367,7 +367,9 @@ export function LiveRoom({
                 className="h-12 rounded-[4px] bg-[var(--brand-accent)] text-[var(--brand-accent-ink)] px-4 text-[15px] font-semibold inline-flex items-center justify-center gap-2 hover:bg-[var(--brand-accent-hover)] transition-colors disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
               >
                 <Check className="size-4 shrink-0" aria-hidden="true" />
-                <span>Done (Space)</span>
+                <span>
+                  Done<span className="pointer-coarse:hidden"> (Space)</span>
+                </span>
               </button>
 
               <button
@@ -432,7 +434,7 @@ export function LiveRoom({
               </AlertDialog>
             </div>
 
-            <p className="text-[12px] text-[var(--muted-ink)]">
+            <p className="text-[12px] text-[var(--muted-ink)] pointer-coarse:hidden">
               Shortcut: press <kbd className="rounded bg-[var(--bg)] px-1.5 py-0.5 font-medium text-[var(--ink)]">Space</kbd> when done speaking, or while the AI speaks to interrupt.
             </p>
           </div>

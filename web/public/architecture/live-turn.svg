@@ -1263,4 +1263,72 @@ opened. The complete license is preserved in
             <text x="575" y="968" class="t-muted" font-size="10" font-weight="500">message</text>
           </g>
         </g>
-      </svg>
+      <style id="gyan-house-theme">
+/* Gyan house palette (Graphite & Safety Orange) over archify classic. */
+html[data-preset="classic"][data-theme="dark"],
+svg[data-preset="classic"][data-theme="dark"],
+svg[data-preset="classic"]:root:not([data-theme="light"]) {
+  color-scheme: dark;
+  --bg: #18191b;
+  --grid: #26282c;
+  --canvas-dot: rgba(239, 240, 241, 0.07);
+  --text: #eff0f1;
+  --text-muted: #9c9ea3;
+  --text-dim: #63666d;
+  --text-faint: #8d9096;
+  --panel: #1e2023;
+  --panel-border: #303338;
+  --lane-fill: rgba(239, 240, 241, 0.025);
+  --lane-stroke: #3a3d42;
+  --arrow: #8d9096;
+  --arrow-emphasis: #ff4a1f;
+  --edge-label: var(--arrow);
+  --mask: #1e2023;
+  --frontend-fill: rgba(86, 190, 205, 0.1);
+  --frontend-stroke: #6cc4d1;
+  --backend-fill: rgba(92, 186, 140, 0.1);
+  --backend-stroke: #72c39a;
+  --database-fill: rgba(164, 150, 214, 0.11);
+  --database-stroke: #b1a5dc;
+  --cloud-fill: rgba(222, 175, 86, 0.1);
+  --cloud-stroke: #dfb562;
+  --security-fill: rgba(232, 128, 140, 0.1);
+  --security-stroke: #e98c97;
+  --messagebus-fill: rgba(255, 74, 31, 0.1);
+  --messagebus-stroke: #ff7a59;
+  --external-fill: rgba(156, 158, 163, 0.09);
+  --external-stroke: #9c9ea3;
+  --toolbar-bg: rgba(34, 36, 39, 0.94);
+  --toolbar-border: #3a3d42;
+  --toolbar-text: #e3e5e8;
+  --toolbar-hover: #2a2d31;
+  --toolbar-menu-bg: #222427;
+}
+html[data-preset="classic"][data-theme="light"],
+svg[data-preset="classic"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #eff0f1;
+  --grid: #e3e5e8;
+  --canvas-dot: #d3d6da;
+  --text: #18191b;
+  --text-muted: #52565e;
+  --text-dim: #9a9ea5;
+  --text-faint: #5f636b;
+  --panel: #f8f9fa;
+  --panel-border: #d0d3d8;
+  --lane-fill: rgba(24, 25, 27, 0.025);
+  --lane-stroke: #c4c8ce;
+  --arrow: #6b6f76;
+  --arrow-emphasis: #d93a12;
+  --edge-label: var(--text-muted);
+  --mask: #f8f9fa;
+  --external-fill: rgba(82, 86, 94, 0.08);
+  --external-stroke: #5f636b;
+  --toolbar-bg: rgba(248, 249, 250, 0.95);
+  --toolbar-border: #d0d3d8;
+  --toolbar-text: #2c2e32;
+  --toolbar-hover: #ffffff;
+  --toolbar-menu-bg: #f8f9fa;
+}
+</style>
+</svg>
